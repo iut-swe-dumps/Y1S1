@@ -1,0 +1,6 @@
+[submodule "cse4107"]
+	path = cse4107
+	url = https://github.com/iut-swe-dumps/cse4107
+[submodule "phy4143"]
+	path = phy4143
+	url = https://github.com/iut-swe-dumps/phy4143
